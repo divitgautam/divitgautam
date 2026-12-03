@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Tech stack as a data pipeline. Sources: Dynamics 365, Salesforce, SQL Server and Postgres, Excel and APIs. Transform: Power Query, Python and Pandas, SQL, PySpark. Model: DAX, star-schema models, Microsoft Fabric, scikit-learn. Insight: Power BI dashboards, pipeline and win-rate, revenue forecasts, Copilot Studio and Power Automate.">
+  <style>
+    .flow { animation: flow 1.6s linear infinite; }
+    .node { opacity: 0; animation: rise .5s ease-out forwards; }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .node { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="998" height="378" rx="22" fill="#111A2E" stroke="#22304D" stroke-width="1.5"/>
+  <text x="40" y="46" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#E6EDF7">How I hunt for insight</text>
+  <text x="960" y="46" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8A9BB8">raw CRM data  →  decisions</text>
+  <path d="M225,132.0 C255.0,132.0 255.0,132.0 285,132.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-0.00s" d="M225,132.0 C255.0,132.0 255.0,132.0 285,132.0" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#A78BFA"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite" path="M225,132.0 C255.0,132.0 255.0,132.0 285,132.0"/></circle><path d="M225,192.0 C255.0,192.0 255.0,192.0 285,192.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-0.37s" d="M225,192.0 C255.0,192.0 255.0,192.0 285,192.0" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#A78BFA"><animateMotion dur="2.9s" begin="0.3s" repeatCount="indefinite" path="M225,192.0 C255.0,192.0 255.0,192.0 285,192.0"/></circle><path d="M225,252.0 C255.0,252.0 255.0,252.0 285,252.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-0.74s" d="M225,252.0 C255.0,252.0 255.0,252.0 285,252.0" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#A78BFA"><animateMotion dur="3.4s" begin="0.6s" repeatCount="indefinite" path="M225,252.0 C255.0,252.0 255.0,252.0 285,252.0"/></circle><path d="M225,312.0 C255.0,312.0 255.0,132.0 285,132.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-1.11s" d="M225,312.0 C255.0,312.0 255.0,132.0 285,132.0" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#A78BFA"><animateMotion dur="2.4s" begin="0.9s" repeatCount="indefinite" path="M225,312.0 C255.0,312.0 255.0,132.0 285,132.0"/></circle><path d="M470,132.0 C500.0,132.0 500.0,132.0 530,132.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-1.48s" d="M470,132.0 C500.0,132.0 500.0,132.0 530,132.0" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#4ADE80"><animateMotion dur="2.9s" begin="1.2s" repeatCount="indefinite" path="M470,132.0 C500.0,132.0 500.0,132.0 530,132.0"/></circle><path d="M470,192.0 C500.0,192.0 500.0,312.0 530,312.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-1.85s" d="M470,192.0 C500.0,192.0 500.0,312.0 530,312.0" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#4ADE80"><animateMotion dur="3.4s" begin="1.5s" repeatCount="indefinite" path="M470,192.0 C500.0,192.0 500.0,312.0 530,312.0"/></circle><path d="M470,252.0 C500.0,252.0 500.0,192.0 530,192.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-2.22s" d="M470,252.0 C500.0,252.0 500.0,192.0 530,192.0" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#4ADE80"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M470,252.0 C500.0,252.0 500.0,192.0 530,192.0"/></circle><path d="M470,312.0 C500.0,312.0 500.0,252.0 530,252.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-2.59s" d="M470,312.0 C500.0,312.0 500.0,252.0 530,252.0" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#4ADE80"><animateMotion dur="2.9s" begin="2.1s" repeatCount="indefinite" path="M470,312.0 C500.0,312.0 500.0,252.0 530,252.0"/></circle><path d="M715,132.0 C745.0,132.0 745.0,192.0 775,192.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-2.96s" d="M715,132.0 C745.0,132.0 745.0,192.0 775,192.0" fill="none" stroke="#F2C811" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#F2C811"><animateMotion dur="3.4s" begin="2.4s" repeatCount="indefinite" path="M715,132.0 C745.0,132.0 745.0,192.0 775,192.0"/></circle><path d="M715,192.0 C745.0,192.0 745.0,132.0 775,132.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-3.33s" d="M715,192.0 C745.0,192.0 745.0,132.0 775,132.0" fill="none" stroke="#F2C811" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#F2C811"><animateMotion dur="2.4s" begin="2.7s" repeatCount="indefinite" path="M715,192.0 C745.0,192.0 745.0,132.0 775,132.0"/></circle><path d="M715,252.0 C745.0,252.0 745.0,132.0 775,132.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-3.70s" d="M715,252.0 C745.0,252.0 745.0,132.0 775,132.0" fill="none" stroke="#F2C811" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#F2C811"><animateMotion dur="2.9s" begin="3.0s" repeatCount="indefinite" path="M715,252.0 C745.0,252.0 745.0,132.0 775,132.0"/></circle><path d="M715,312.0 C745.0,312.0 745.0,252.0 775,252.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-4.07s" d="M715,312.0 C745.0,312.0 745.0,252.0 775,252.0" fill="none" stroke="#F2C811" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#F2C811"><animateMotion dur="3.4s" begin="3.3s" repeatCount="indefinite" path="M715,312.0 C745.0,312.0 745.0,252.0 775,252.0"/></circle><path d="M715,252.0 C745.0,252.0 745.0,312.0 775,312.0" fill="none" stroke="#2B3A5C" stroke-width="2"/><path class="flow" style="animation-delay:-4.44s" d="M715,252.0 C745.0,252.0 745.0,312.0 775,312.0" fill="none" stroke="#F2C811" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 14"/><circle r="3.5" fill="#F2C811"><animateMotion dur="2.4s" begin="3.6s" repeatCount="indefinite" path="M715,252.0 C745.0,252.0 745.0,312.0 775,312.0"/></circle>
+  <text x="40" y="80" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#38BDF8">01 · SOURCE</text><text x="285" y="80" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#A78BFA">02 · TRANSFORM</text><text x="530" y="80" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#4ADE80">03 · MODEL</text><text x="775" y="80" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#F2C811">04 · INSIGHT</text>
+  <g class="node" style="animation-delay:0.00s">
+          <rect x="40" y="110" width="185" height="44" rx="10" fill="#0E1628" stroke="#38BDF8" stroke-opacity=".55"/>
+          <rect x="40" y="110" width="5" height="44" rx="2" fill="#38BDF8"/>
+          <text x="58" y="137" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Dynamics 365</text>
+        </g><g class="node" style="animation-delay:0.06s">
+          <rect x="40" y="170" width="185" height="44" rx="10" fill="#0E1628" stroke="#38BDF8" stroke-opacity=".55"/>
+          <rect x="40" y="170" width="5" height="44" rx="2" fill="#38BDF8"/>
+          <text x="58" y="197" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Salesforce</text>
+        </g><g class="node" style="animation-delay:0.12s">
+          <rect x="40" y="230" width="185" height="44" rx="10" fill="#0E1628" stroke="#38BDF8" stroke-opacity=".55"/>
+          <rect x="40" y="230" width="5" height="44" rx="2" fill="#38BDF8"/>
+          <text x="58" y="257" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">SQL Server / Postgres</text>
+        </g><g class="node" style="animation-delay:0.18s">
+          <rect x="40" y="290" width="185" height="44" rx="10" fill="#0E1628" stroke="#38BDF8" stroke-opacity=".55"/>
+          <rect x="40" y="290" width="5" height="44" rx="2" fill="#38BDF8"/>
+          <text x="58" y="317" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Excel · CSV · APIs</text>
+        </g><g class="node" style="animation-delay:0.15s">
+          <rect x="285" y="110" width="185" height="44" rx="10" fill="#0E1628" stroke="#A78BFA" stroke-opacity=".55"/>
+          <rect x="285" y="110" width="5" height="44" rx="2" fill="#A78BFA"/>
+          <text x="303" y="137" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Power Query (M)</text>
+        </g><g class="node" style="animation-delay:0.21s">
+          <rect x="285" y="170" width="185" height="44" rx="10" fill="#0E1628" stroke="#A78BFA" stroke-opacity=".55"/>
+          <rect x="285" y="170" width="5" height="44" rx="2" fill="#A78BFA"/>
+          <text x="303" y="197" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Python · Pandas</text>
+        </g><g class="node" style="animation-delay:0.27s">
+          <rect x="285" y="230" width="185" height="44" rx="10" fill="#0E1628" stroke="#A78BFA" stroke-opacity=".55"/>
+          <rect x="285" y="230" width="5" height="44" rx="2" fill="#A78BFA"/>
+          <text x="303" y="257" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">SQL · CTEs · windows</text>
+        </g><g class="node" style="animation-delay:0.33s">
+          <rect x="285" y="290" width="185" height="44" rx="10" fill="#0E1628" stroke="#A78BFA" stroke-opacity=".55"/>
+          <rect x="285" y="290" width="5" height="44" rx="2" fill="#A78BFA"/>
+          <text x="303" y="317" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">PySpark (learning)</text>
+        </g><g class="node" style="animation-delay:0.30s">
+          <rect x="530" y="110" width="185" height="44" rx="10" fill="#0E1628" stroke="#4ADE80" stroke-opacity=".55"/>
+          <rect x="530" y="110" width="5" height="44" rx="2" fill="#4ADE80"/>
+          <text x="548" y="137" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">DAX measures</text>
+        </g><g class="node" style="animation-delay:0.36s">
+          <rect x="530" y="170" width="185" height="44" rx="10" fill="#0E1628" stroke="#4ADE80" stroke-opacity=".55"/>
+          <rect x="530" y="170" width="5" height="44" rx="2" fill="#4ADE80"/>
+          <text x="548" y="197" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Star-schema models</text>
+        </g><g class="node" style="animation-delay:0.42s">
+          <rect x="530" y="230" width="185" height="44" rx="10" fill="#0E1628" stroke="#4ADE80" stroke-opacity=".55"/>
+          <rect x="530" y="230" width="5" height="44" rx="2" fill="#4ADE80"/>
+          <text x="548" y="257" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Microsoft Fabric</text>
+        </g><g class="node" style="animation-delay:0.48s">
+          <rect x="530" y="290" width="185" height="44" rx="10" fill="#0E1628" stroke="#4ADE80" stroke-opacity=".55"/>
+          <rect x="530" y="290" width="5" height="44" rx="2" fill="#4ADE80"/>
+          <text x="548" y="317" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">scikit-learn · ML</text>
+        </g><g class="node" style="animation-delay:0.45s">
+          <rect x="775" y="110" width="185" height="44" rx="10" fill="#0E1628" stroke="#F2C811" stroke-opacity=".55"/>
+          <rect x="775" y="110" width="5" height="44" rx="2" fill="#F2C811"/>
+          <text x="793" y="137" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Power BI dashboards</text>
+        </g><g class="node" style="animation-delay:0.51s">
+          <rect x="775" y="170" width="185" height="44" rx="10" fill="#0E1628" stroke="#F2C811" stroke-opacity=".55"/>
+          <rect x="775" y="170" width="5" height="44" rx="2" fill="#F2C811"/>
+          <text x="793" y="197" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Pipeline &amp; win-rate</text>
+        </g><g class="node" style="animation-delay:0.57s">
+          <rect x="775" y="230" width="185" height="44" rx="10" fill="#0E1628" stroke="#F2C811" stroke-opacity=".55"/>
+          <rect x="775" y="230" width="5" height="44" rx="2" fill="#F2C811"/>
+          <text x="793" y="257" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Revenue forecasts</text>
+        </g><g class="node" style="animation-delay:0.63s">
+          <rect x="775" y="290" width="185" height="44" rx="10" fill="#0E1628" stroke="#F2C811" stroke-opacity=".55"/>
+          <rect x="775" y="290" width="5" height="44" rx="2" fill="#F2C811"/>
+          <text x="793" y="317" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#E6EDF7">Copilot · Automate</text>
+        </g>
+</svg>

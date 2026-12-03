@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Divit Gautam, The Data Wolf. BI and Sales Ops Data Analyst.">
+  <style>
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 40s linear infinite; }
+    .spin-r { transform-box: fill-box; transform-origin: center; animation: spin 22s linear infinite reverse; }
+    .eye { animation: glow 3s ease-in-out infinite; }
+    .fade { opacity: 0; animation: fade .7s ease-out forwards; }
+    .kpi { opacity: 0; animation: rise .6s ease-out forwards; }
+    .caret { animation: blink 1s step-end infinite; }
+    .orb { animation: pulse 4s ease-in-out infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes glow { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: .7; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1A30"/><stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity=".35"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9D6E8"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="378" rx="22" fill="url(#bg)" stroke="#22304D" stroke-width="1.5"/>
+  <!-- faint grid, a nod to dashboards -->
+  <g stroke="#16213A" stroke-width="1">
+    <line x1="40" y1="1" x2="40" y2="379"/><line x1="80" y1="1" x2="80" y2="379"/><line x1="120" y1="1" x2="120" y2="379"/><line x1="160" y1="1" x2="160" y2="379"/><line x1="200" y1="1" x2="200" y2="379"/><line x1="240" y1="1" x2="240" y2="379"/><line x1="280" y1="1" x2="280" y2="379"/><line x1="320" y1="1" x2="320" y2="379"/><line x1="360" y1="1" x2="360" y2="379"/><line x1="400" y1="1" x2="400" y2="379"/><line x1="440" y1="1" x2="440" y2="379"/><line x1="480" y1="1" x2="480" y2="379"/><line x1="520" y1="1" x2="520" y2="379"/><line x1="560" y1="1" x2="560" y2="379"/><line x1="600" y1="1" x2="600" y2="379"/><line x1="640" y1="1" x2="640" y2="379"/><line x1="680" y1="1" x2="680" y2="379"/><line x1="720" y1="1" x2="720" y2="379"/><line x1="760" y1="1" x2="760" y2="379"/><line x1="800" y1="1" x2="800" y2="379"/><line x1="840" y1="1" x2="840" y2="379"/><line x1="880" y1="1" x2="880" y2="379"/><line x1="920" y1="1" x2="920" y2="379"/><line x1="960" y1="1" x2="960" y2="379"/>
+    <line x1="1" y1="40" x2="999" y2="40"/><line x1="1" y1="80" x2="999" y2="80"/><line x1="1" y1="120" x2="999" y2="120"/><line x1="1" y1="160" x2="999" y2="160"/><line x1="1" y1="200" x2="999" y2="200"/><line x1="1" y1="240" x2="999" y2="240"/><line x1="1" y1="280" x2="999" y2="280"/><line x1="1" y1="320" x2="999" y2="320"/><line x1="1" y1="360" x2="999" y2="360"/>
+  </g>
+  <rect x="1" y="1" width="998" height="378" rx="22" fill="none" stroke="#22304D" stroke-width="1.5"/>
+
+  <g transform="translate(185 190)">
+    <circle class="orb" r="150" fill="url(#halo)"/>
+    <g class="spin"><line x1="132.0" y1="0.0" x2="146.0" y2="0.0" stroke="#F2C811" stroke-width="3" stroke-linecap="round"/><line x1="135.3" y1="14.2" x2="142.2" y2="14.9" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="133.0" y1="28.3" x2="139.9" y2="29.7" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="129.3" y1="42.0" x2="136.0" y2="44.2" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="124.2" y1="55.3" x2="130.6" y2="58.2" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="114.3" y1="66.0" x2="126.4" y2="73.0" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><line x1="110.0" y1="79.9" x2="115.7" y2="84.1" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="101.1" y1="91.0" x2="106.3" y2="95.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="91.0" y1="101.1" x2="95.7" y2="106.3" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="79.9" y1="110.0" x2="84.1" y2="115.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="66.0" y1="114.3" x2="73.0" y2="126.4" stroke="#2B3A5C" stroke-width="3" stroke-linecap="round"/><line x1="55.3" y1="124.2" x2="58.2" y2="130.6" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="42.0" y1="129.3" x2="44.2" y2="136.0" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="28.3" y1="133.0" x2="29.7" y2="139.9" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="14.2" y1="135.3" x2="14.9" y2="142.2" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="0.0" y1="132.0" x2="0.0" y2="146.0" stroke="#F2C811" stroke-width="3" stroke-linecap="round"/><line x1="-14.2" y1="135.3" x2="-14.9" y2="142.2" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="-28.3" y1="133.0" x2="-29.7" y2="139.9" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="-42.0" y1="129.3" x2="-44.2" y2="136.0" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="-55.3" y1="124.2" x2="-58.2" y2="130.6" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="-66.0" y1="114.3" x2="-73.0" y2="126.4" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><line x1="-79.9" y1="110.0" x2="-84.1" y2="115.7" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="-91.0" y1="101.1" x2="-95.7" y2="106.3" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-101.1" y1="91.0" x2="-106.3" y2="95.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-110.0" y1="79.9" x2="-115.7" y2="84.1" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-114.3" y1="66.0" x2="-126.4" y2="73.0" stroke="#2B3A5C" stroke-width="3" stroke-linecap="round"/><line x1="-124.2" y1="55.3" x2="-130.6" y2="58.2" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-129.3" y1="42.0" x2="-136.0" y2="44.2" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-133.0" y1="28.3" x2="-139.9" y2="29.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-135.3" y1="14.2" x2="-142.2" y2="14.9" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-132.0" y1="0.0" x2="-146.0" y2="0.0" stroke="#F2C811" stroke-width="3" stroke-linecap="round"/><line x1="-135.3" y1="-14.2" x2="-142.2" y2="-14.9" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="-133.0" y1="-28.3" x2="-139.9" y2="-29.7" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="-129.3" y1="-42.0" x2="-136.0" y2="-44.2" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="-124.2" y1="-55.3" x2="-130.6" y2="-58.2" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="-114.3" y1="-66.0" x2="-126.4" y2="-73.0" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><line x1="-110.0" y1="-79.9" x2="-115.7" y2="-84.1" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="-101.1" y1="-91.0" x2="-106.3" y2="-95.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-91.0" y1="-101.1" x2="-95.7" y2="-106.3" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-79.9" y1="-110.0" x2="-84.1" y2="-115.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-66.0" y1="-114.3" x2="-73.0" y2="-126.4" stroke="#2B3A5C" stroke-width="3" stroke-linecap="round"/><line x1="-55.3" y1="-124.2" x2="-58.2" y2="-130.6" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-42.0" y1="-129.3" x2="-44.2" y2="-136.0" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-28.3" y1="-133.0" x2="-29.7" y2="-139.9" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-14.2" y1="-135.3" x2="-14.9" y2="-142.2" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="-0.0" y1="-132.0" x2="-0.0" y2="-146.0" stroke="#F2C811" stroke-width="3" stroke-linecap="round"/><line x1="14.2" y1="-135.3" x2="14.9" y2="-142.2" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="28.3" y1="-133.0" x2="29.7" y2="-139.9" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="42.0" y1="-129.3" x2="44.2" y2="-136.0" stroke="#F2C811" stroke-width="2" stroke-linecap="round"/><line x1="55.3" y1="-124.2" x2="58.2" y2="-130.6" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="66.0" y1="-114.3" x2="73.0" y2="-126.4" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><line x1="79.9" y1="-110.0" x2="84.1" y2="-115.7" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/><line x1="91.0" y1="-101.1" x2="95.7" y2="-106.3" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="101.1" y1="-91.0" x2="106.3" y2="-95.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="110.0" y1="-79.9" x2="115.7" y2="-84.1" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="114.3" y1="-66.0" x2="126.4" y2="-73.0" stroke="#2B3A5C" stroke-width="3" stroke-linecap="round"/><line x1="124.2" y1="-55.3" x2="130.6" y2="-58.2" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="129.3" y1="-42.0" x2="136.0" y2="-44.2" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="133.0" y1="-28.3" x2="139.9" y2="-29.7" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/><line x1="135.3" y1="-14.2" x2="142.2" y2="-14.9" stroke="#2B3A5C" stroke-width="2" stroke-linecap="round"/></g>
+    <circle class="spin-r" r="122" fill="none" stroke="#F2C811" stroke-opacity=".55" stroke-width="2" stroke-dasharray="4 10"/>
+    <circle r="112" fill="#0E1628" stroke="#2B3A5C" stroke-width="2"/>
+    <g transform="translate(0 -6)"><g transform="scale(0.95)" stroke="#0B1220" stroke-width="1.2" stroke-linejoin="round"><polygon points="-48,-95 -22,-48 -58,-30" fill="#7E8FAD"/><polygon points="-44,-80 -28,-50 -50,-38" fill="#2A3550"/><polygon points="-22,-48 0,-40 0,-10 -22,-2" fill="#D5DEEC"/><polygon points="-58,-30 -22,-48 -22,-2 -70,10" fill="#9AA9C3"/><polygon points="-70,10 -22,-2 -14,30 -40,40" fill="#6B7A97"/><polygon points="-22,-2 0,-10 0,58 -14,30" fill="#BCC8DB"/><polygon points="-40,40 -14,30 0,58 0,80" fill="#55637F"/><polygon points="48,-95 22,-48 58,-30" fill="#64759A"/><polygon points="44,-80 28,-50 50,-38" fill="#232D45"/><polygon points="22,-48 -0,-40 -0,-10 22,-2" fill="#B9C5D8"/><polygon points="58,-30 22,-48 22,-2 70,10" fill="#7C8BA7"/><polygon points="70,10 22,-2 14,30 40,40" fill="#4F5D79"/><polygon points="22,-2 -0,-10 -0,58 14,30" fill="#A3B0C6"/><polygon points="40,40 14,30 -0,58 -0,80" fill="#424F6A"/><polygon class="eye" points="-32,-6 -14,0 -28,5" fill="#F2C811"/><polygon class="eye" points="32,-6 14,0 28,5" fill="#F2C811"/><polygon points="-10,54 10,54 0,66" fill="#0B1220"/></g></g>
+  </g>
+
+  <g class="fade" style="animation-delay:.1s">
+    <text x="380" y="70" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="15" fill="#4ADE80">~/github $ <tspan fill="#E6EDF7">whoami</tspan><tspan class="caret" fill="#F2C811"> ▋</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.3s">
+    <text x="378" y="122" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="url(#name)">Divit Gautam</text>
+  </g>
+  <g class="fade" style="animation-delay:.5s">
+    <text x="380" y="152" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#F2C811">THE DATA WOLF  <tspan fill="#8A9BB8" font-weight="400">·  @thedatawolf.divit</tspan></text>
+  </g>
+  <g class="fade" style="animation-delay:.7s" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#E6EDF7">
+    <circle cx="386" cy="181" r="4" fill="#F2C811"/><text x="398" y="186">BI &amp; Sales Ops Data Analyst · Power BI · DAX · SQL · Python</text>
+    <circle cx="386" cy="206" r="4" fill="#38BDF8"/><text x="398" y="211">Chandigarh, India · turning CRM data into revenue decisions</text>
+    <circle cx="386" cy="231" r="4" fill="#4ADE80"/><text x="398" y="236">Learning: Microsoft Fabric · Databricks · Snowflake · PySpark</text>
+  </g>
+  <g class="kpi" style="animation-delay:0.90s">
+      <rect x="380" y="262" width="136" height="74" rx="12" fill="#0E1628" stroke="#22304D"/>
+      <text x="396" y="298" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2C811">4+</text>
+      <text x="396" y="321" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A9BB8">years in data</text>
+    </g><g class="kpi" style="animation-delay:1.05s">
+      <rect x="528" y="262" width="136" height="74" rx="12" fill="#0E1628" stroke="#22304D"/>
+      <text x="544" y="298" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2C811">3</text>
+      <text x="544" y="321" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A9BB8">companies</text>
+    </g><g class="kpi" style="animation-delay:1.20s">
+      <rect x="676" y="262" width="136" height="74" rx="12" fill="#0E1628" stroke="#22304D"/>
+      <text x="692" y="298" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2C811">2</text>
+      <text x="692" y="321" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A9BB8">CRMs: D365 + SFDC</text>
+    </g><g class="kpi" style="animation-delay:1.35s">
+      <rect x="824" y="262" width="136" height="74" rx="12" fill="#0E1628" stroke="#22304D"/>
+      <text x="840" y="298" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#4ADE80">NOW</text>
+      <text x="840" y="321" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8A9BB8">open to work</text>
+    </g>
+</svg>

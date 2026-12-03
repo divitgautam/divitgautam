@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="Thanks for stopping by. Let's turn your data into decisions. The Data Wolf, @thedatawolf.divit">
+  <style>
+    .type { animation: type 3.2s steps(60) .4s both; }
+    .caret { animation: blink 1s step-end infinite; }
+    .eye { animation: glow 3s ease-in-out infinite; }
+    @keyframes type { from { width: 0; } to { width: 820px; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes glow { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .type { width: 820px; } }
+  </style>
+  <defs><clipPath id="c"><rect class="type" x="130" y="30" height="60" width="820"/></clipPath></defs>
+  <rect x="1" y="1" width="998" height="168" rx="22" fill="#111A2E" stroke="#22304D" stroke-width="1.5"/>
+  <g transform="translate(72 84)"><g transform="scale(0.36)" stroke="#0B1220" stroke-width="1.2" stroke-linejoin="round"><polygon points="-48,-95 -22,-48 -58,-30" fill="#7E8FAD"/><polygon points="-44,-80 -28,-50 -50,-38" fill="#2A3550"/><polygon points="-22,-48 0,-40 0,-10 -22,-2" fill="#D5DEEC"/><polygon points="-58,-30 -22,-48 -22,-2 -70,10" fill="#9AA9C3"/><polygon points="-70,10 -22,-2 -14,30 -40,40" fill="#6B7A97"/><polygon points="-22,-2 0,-10 0,58 -14,30" fill="#BCC8DB"/><polygon points="-40,40 -14,30 0,58 0,80" fill="#55637F"/><polygon points="48,-95 22,-48 58,-30" fill="#64759A"/><polygon points="44,-80 28,-50 50,-38" fill="#232D45"/><polygon points="22,-48 -0,-40 -0,-10 22,-2" fill="#B9C5D8"/><polygon points="58,-30 22,-48 22,-2 70,10" fill="#7C8BA7"/><polygon points="70,10 22,-2 14,30 40,40" fill="#4F5D79"/><polygon points="22,-2 -0,-10 -0,58 14,30" fill="#A3B0C6"/><polygon points="40,40 14,30 -0,58 -0,80" fill="#424F6A"/><polygon class="eye" points="-32,-6 -14,0 -28,5" fill="#F2C811"/><polygon class="eye" points="32,-6 14,0 28,5" fill="#F2C811"/><polygon points="-10,54 10,54 0,66" fill="#0B1220"/></g></g>
+  <g clip-path="url(#c)">
+    <text x="132" y="72" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="21" fill="#E6EDF7">Thanks for stopping by. Let's turn your data into decisions.</text>
+  </g>
+  <text x="132" y="118" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F2C811">THE DATA WOLF <tspan fill="#8A9BB8" font-weight="400">· @thedatawolf.divit · run with the pack</tspan><tspan class="caret" fill="#F2C811"> ▋</tspan></text>
+</svg>

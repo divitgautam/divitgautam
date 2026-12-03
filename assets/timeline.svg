@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="362" viewBox="0 0 1000 362" role="img" aria-label="Career timeline: Code Brew Labs, Data Analyst, May 2022 to January 2023. Teleperformance, Data Analyst, January 2023 to September 2024. Cotiviti, Sales Ops Data Analyst, September 2024 to August 2026. Open to a new BI or Data Analyst role now.">
+  <style>
+    .bar { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: grow .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    .lbl { opacity: 0; animation: fade .5s ease-out forwards; }
+    .pulse { animation: dash 1.2s linear infinite; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes dash { to { stroke-dashoffset: -24; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .bar { transform: none; } .lbl { opacity: 1; } }
+  </style>
+  <rect x="1" y="1" width="998" height="360" rx="22" fill="#111A2E" stroke="#22304D" stroke-width="1.5"/>
+  <text x="40" y="46" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#E6EDF7">The trail so far</text>
+  <text x="960" y="46" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12.5" fill="#8A9BB8">4+ years · analytics → BI → sales ops</text>
+  <line x1="150.0" y1="84" x2="150.0" y2="322" stroke="#1C2740" stroke-dasharray="3 5"/><text x="150.0" y="344" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#8A9BB8">2022</text><line x1="295.5" y1="84" x2="295.5" y2="322" stroke="#1C2740" stroke-dasharray="3 5"/><text x="295.5" y="344" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#8A9BB8">2023</text><line x1="440.9" y1="84" x2="440.9" y2="322" stroke="#1C2740" stroke-dasharray="3 5"/><text x="440.9" y="344" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#8A9BB8">2024</text><line x1="586.4" y1="84" x2="586.4" y2="322" stroke="#1C2740" stroke-dasharray="3 5"/><text x="586.4" y="344" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#8A9BB8">2025</text><line x1="731.8" y1="84" x2="731.8" y2="322" stroke="#1C2740" stroke-dasharray="3 5"/><text x="731.8" y="344" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#8A9BB8">2026</text><line x1="877.3" y1="84" x2="877.3" y2="322" stroke="#1C2740" stroke-dasharray="3 5"/><text x="877.3" y="344" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" fill="#8A9BB8">2027</text>
+  <g>
+      <text x="40" y="111" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E6EDF7">Code Brew Labs</text>
+      <text x="40" y="129" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8A9BB8">Data Analyst</text>
+      <rect x="198.5" y="96" width="97.0" height="30" rx="8" fill="#38BDF8" fill-opacity=".2"/>
+      <rect class="bar" style="animation-delay:0.30s" x="198.5" y="96" width="97.0" height="30" rx="8" fill="#38BDF8"/>
+      <text class="lbl" style="animation-delay:0.90s" x="305.5" y="116" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" font-weight="700" fill="#38BDF8">05/2022 – 01/2023</text>
+    </g><g>
+      <text x="40" y="173" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E6EDF7">Teleperformance</text>
+      <text x="40" y="191" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8A9BB8">Data Analyst</text>
+      <rect x="295.5" y="158" width="242.4" height="30" rx="8" fill="#A78BFA" fill-opacity=".2"/>
+      <rect class="bar" style="animation-delay:0.65s" x="295.5" y="158" width="242.4" height="30" rx="8" fill="#A78BFA"/>
+      <text class="lbl" style="animation-delay:1.25s" x="305.5" y="178" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" font-weight="700" fill="#0B1220">01/2023 – 09/2024</text>
+    </g><g>
+      <text x="40" y="235" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E6EDF7">Cotiviti</text>
+      <text x="40" y="253" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8A9BB8">Sales Ops Data Analyst</text>
+      <rect x="537.9" y="220" width="278.8" height="30" rx="8" fill="#F2C811" fill-opacity=".2"/>
+      <rect class="bar" style="animation-delay:1.00s" x="537.9" y="220" width="278.8" height="30" rx="8" fill="#F2C811"/>
+      <text class="lbl" style="animation-delay:1.60s" x="547.9" y="240" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" font-weight="700" fill="#0B1220">09/2024 – 08/2026</text>
+    </g>
+  <g class="lbl" style="animation-delay:2s">
+  <text x="40" y="297" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#4ADE80">Your team?</text>
+  <text x="40" y="315" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#8A9BB8">BI / Data Analyst</text>
+  <rect class="pulse" x="865.2" y="282" width="84.8" height="30" rx="8" fill="none" stroke="#4ADE80" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="853.2" y="302" text-anchor="end" font-family="Consolas, 'SFMono-Regular', Menlo, 'Courier New', monospace" font-size="12" font-weight="700" fill="#4ADE80">available now →</text>
+</g>
+</svg>
